@@ -62,7 +62,6 @@ WattWise-SQL-Energy-Analytics/
 │   ├── 07_stored_procedures.sql
 │   ├── 08_indexes.sql
 │   └── 09_model_evaluation.sql
-├── screenshots/
 ├── README.md
 └── .gitignore
 ```
