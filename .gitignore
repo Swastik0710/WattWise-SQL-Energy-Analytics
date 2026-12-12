@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.local
+
+# Database credentials
+credentials.json
+config.local.sql
+
+# Database dumps
+*.dump
+*.bak
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Large raw dataset
+dataset/household_power_consumption.txt
